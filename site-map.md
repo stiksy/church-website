@@ -92,16 +92,12 @@ Plus: church office details (address, phone, email, opening hours), embedded Goo
 - Main navigation (6 items above)
 - "Watch Online" CTA button _(links to YouTube channel)_
 - "Plan a Visit" CTA button
-- "Hire Our Rooms" CTA button
 
 ### Footer
-- **Column 1 — About:** Who We Are, Our Team, Beliefs, Mission & Outreach, Visit Us
+- **Column 1 — About:** Who We Are, Our Team, Beliefs, Mission & Outreach, Visit Us, Pastoral Care
 - **Column 2 — Connect:** What's On, Families, Community Groups, Small Groups, Serve With Us
-- **Column 3 — Support:** Give, Pastoral Care, Prayer Requests
-- **Column 4 — Quick Links:** Safeguarding, Privacy Policy, Cookie Policy, Accessibility Statement
-- **Column 5 — Contact:** Church address, phone & email, office hours, social media icons (Facebook, Instagram, YouTube)
-
-> Note: Admin login removed from footer.
+- **Column 3 — Give & Hire:** Give, Hall Hire
+- **Column 4 — Legal & Contact:** Safeguarding, Privacy Policy, Cookie Policy, Accessibility Statement, church address, phone & email, office hours, social media icons (Facebook, Instagram, YouTube)
 
 ---
 
